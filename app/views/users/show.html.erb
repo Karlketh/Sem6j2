@@ -1,0 +1,19 @@
+<div class="container mt-4">
+
+  <div class="card shadow-sm p-4">
+
+    <h1 class="mb-3">Profil utilisateur</h1>
+
+    <p><strong>Prénom :</strong> <%= @user.first_name %></p>
+    <p><strong>Nom :</strong> <%= @user.last_name %></p>
+    <p><strong>Description :</strong> <%= @user.description %></p>
+    <p><strong>Email :</strong> <%= @user.email %></p>
+    <p><strong>Âge :</strong> <%= @user.age %></p>
+
+    <hr>
+
+    <%= link_to "Retour à l'accueil", root_path, class: "btn btn-secondary" %>
+
+  </div>
+
+</div>

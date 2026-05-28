@@ -1,0 +1,31 @@
+<div class="container mt-4">
+
+  <h1 class="mb-4">Bienvenue sur The Big Project </h1>
+
+  <div class="d-flex flex-column gap-3">
+
+    <% @gossips.each do |gossip| %>
+
+      <div class="card shadow-sm">
+
+        <div class="card-body">
+
+          <h5 class="card-title"><%= gossip.title %></h5>
+
+          <p class="card-text">
+            Auteur : <%= gossip.user.first_name %>
+          </p>
+
+          <%= link_to "Voir plus",
+              gossip_path(gossip),
+              class: "btn btn-primary btn-sm" %>
+
+        </div>
+
+      </div>
+
+    <% end %>
+
+  </div>
+
+</div>
