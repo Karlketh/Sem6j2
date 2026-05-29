@@ -1,0 +1,22 @@
+<div class="container mt-5" style="max-width: 600px;">
+
+  <h2 class="mb-4">Créer un nouveau potin</h2>
+
+  <%= form_tag gossips_path, method: :post do %>
+
+    <div class="mb-3">
+      <%= label_tag :title, "Titre (3 à 14 caractères)", class: "form-label" %>
+      <%= text_field_tag :title, params[:title], class: "form-control", placeholder: "Ex: Scandale au bureau" %>
+    </div>
+
+    <div class="mb-3">
+      <%= label_tag :content, "Contenu", class: "form-label" %>
+      <%= text_area_tag :content, params[:content], class: "form-control", rows: 5, placeholder: "Raconte ton potin..." %>
+    </div>
+
+    <%= submit_tag "Publier le potin", class: "btn btn-primary" %>
+    <%= link_to "Annuler", gossips_path, class: "btn btn-outline-secondary ms-2" %>
+
+  <% end %>
+
+</div>

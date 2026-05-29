@@ -10,7 +10,7 @@ Rails.application.routes.draw do
       to: 'static_pages#welcome',
       as: 'welcome'
 
-  resources :gossips, only: [:index, :show]
+  resources :gossips, only: [:index, :show, :new, :create]
 
   resources :users, only: [:show]
 
